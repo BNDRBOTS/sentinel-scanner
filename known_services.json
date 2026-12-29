@@ -1,0 +1,328 @@
+[
+  {
+    "name": "Google / Alphabet",
+    "owner": "Google LLC",
+    "category": "Cloud & Productivity / Advertising",
+    "domains": [
+      "google.com",
+      "googleapis.com",
+      "gstatic.com",
+      "googletagmanager.com",
+      "google-analytics.com",
+      "analytics.google.com",
+      "doubleclick.net",
+      "googlesyndication.com",
+      "youtube.com",
+      "ytimg.com",
+      "gmail.com"
+    ],
+    "risk_terms": [
+      "doubleclick.net",
+      "googlesyndication.com",
+      "google-analytics.com",
+      "analytics.google.com"
+    ],
+    "privacy_url": "https://policies.google.com/privacy",
+    "terms_url": "https://policies.google.com/terms",
+    "declared": "Account, usage, device, location (if enabled)",
+    "notes": "AdTech domains present inside a non-browser process is a mismatch worth review."
+  },
+  {
+    "name": "Microsoft",
+    "owner": "Microsoft Corp.",
+    "category": "OS / Cloud / Productivity",
+    "domains": [
+      "microsoft.com",
+      "windows.com",
+      "windows.net",
+      "live.com",
+      "office.com",
+      "office365.com",
+      "azure.com",
+      "msn.com",
+      "bing.com"
+    ],
+    "privacy_url": "https://privacy.microsoft.com/privacystatement",
+    "terms_url": "https://www.microsoft.com/en-us/servicesagreement",
+    "declared": "Account, device, diagnostics/telemetry",
+    "notes": "Telemetry endpoints are expected for Windows diagnostics; volume/frequency spikes are not."
+  },
+  {
+    "name": "Apple",
+    "owner": "Apple Inc.",
+    "category": "OS / Cloud",
+    "domains": [
+      "apple.com",
+      "icloud.com",
+      "mzstatic.com",
+      "cdn-apple.com"
+    ],
+    "privacy_url": "https://www.apple.com/legal/privacy/",
+    "terms_url": "https://www.apple.com/legal/internet-services/terms/site.html",
+    "declared": "Account, device, iCloud content you store",
+    "notes": ""
+  },
+  {
+    "name": "Amazon AWS / Alexa",
+    "owner": "Amazon.com Inc.",
+    "category": "Cloud / Voice / Commerce",
+    "domains": [
+      "amazonaws.com",
+      "amazon.com",
+      "images-amazon.com",
+      "alexa.com"
+    ],
+    "privacy_url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFR71",
+    "terms_url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=508088",
+    "declared": "Account, orders, voice recordings (Alexa), device",
+    "notes": "Many unrelated apps host on AWS \u2014 'AWS' alone does not identify the app."
+  },
+  {
+    "name": "Cloudflare",
+    "owner": "Cloudflare Inc.",
+    "category": "CDN / DNS / Security",
+    "domains": [
+      "cloudflare.com",
+      "cloudflare.net",
+      "workers.dev",
+      "pages.dev"
+    ],
+    "privacy_url": "https://www.cloudflare.com/privacypolicy/",
+    "terms_url": "https://www.cloudflare.com/terms/",
+    "declared": "Network, security & performance logs",
+    "notes": "Shared CDN: thousands of customers share IPs. Domain attribution is often impossible from IP alone."
+  },
+  {
+    "name": "Meta (Facebook / Instagram)",
+    "owner": "Meta Platforms",
+    "category": "Social / Advertising",
+    "domains": [
+      "facebook.com",
+      "fbcdn.net",
+      "instagram.com",
+      "cdninstagram.com",
+      "meta.com"
+    ],
+    "risk_terms": [
+      "facebook.com"
+    ],
+    "privacy_url": "https://www.facebook.com/privacy/policy/",
+    "terms_url": "https://www.facebook.com/legal/terms",
+    "declared": "Account, content, location, device, off-platform activity (Meta Pixel)",
+    "notes": "Pixel/analytics receiving data from an unrelated local app is a classic mismatch."
+  },
+  {
+    "name": "TikTok / ByteDance",
+    "owner": "TikTok Pte. Ltd.",
+    "category": "Social / Entertainment",
+    "domains": [
+      "tiktok.com",
+      "tiktokcdn.com",
+      "byteoversea.com",
+      "ibytedtos.com",
+      "musical.ly"
+    ],
+    "privacy_url": "https://www.tiktok.com/legal/page/global/tiktok-privacy-policy/en",
+    "terms_url": "https://www.tiktok.com/legal/page/global/terms-of-service/en",
+    "declared": "Account, content, device, browsing/video behaviour",
+    "notes": ""
+  },
+  {
+    "name": "Netflix",
+    "owner": "Netflix Inc.",
+    "category": "Streaming",
+    "domains": [
+      "netflix.com",
+      "nflxvideo.net",
+      "nflximg.net"
+    ],
+    "privacy_url": "https://help.netflix.com/legal/privacy",
+    "terms_url": "https://help.netflix.com/legal/termsofuse",
+    "declared": "Account, viewing history, device",
+    "notes": "High sustained downstream volume from a streamer is expected."
+  },
+  {
+    "name": "Spotify",
+    "owner": "Spotify AB",
+    "category": "Streaming / Music",
+    "domains": [
+      "spotify.com",
+      "scdn.co",
+      "spotifycdn.com"
+    ],
+    "privacy_url": "https://www.spotify.com/legal/privacy-policy/",
+    "terms_url": "https://www.spotify.com/legal/end-user-agreement/",
+    "declared": "Account, listening, device",
+    "notes": ""
+  },
+  {
+    "name": "Mozilla Firefox",
+    "owner": "Mozilla Corp.",
+    "category": "Browser",
+    "domains": [
+      "mozilla.org",
+      "mozilla.net",
+      "firefox.com",
+      "mozaws.net"
+    ],
+    "privacy_url": "https://www.mozilla.org/en-US/privacy/",
+    "terms_url": "https://www.mozilla.org/en-US/about/legal/terms/firefox/",
+    "declared": "Minimal telemetry (configurable), account sync",
+    "notes": ""
+  },
+  {
+    "name": "GitHub",
+    "owner": "GitHub / Microsoft",
+    "category": "Developer / Cloud",
+    "domains": [
+      "github.com",
+      "githubusercontent.com",
+      "githubassets.com"
+    ],
+    "privacy_url": "https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement",
+    "terms_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+    "declared": "Account, repositories, usage",
+    "notes": ""
+  },
+  {
+    "name": "OpenAI",
+    "owner": "OpenAI",
+    "category": "AI Service",
+    "domains": [
+      "openai.com",
+      "chatgpt.com",
+      "oaistatic.com",
+      "oaiusercontent.com"
+    ],
+    "privacy_url": "https://openai.com/policies/privacy-policy",
+    "terms_url": "https://openai.com/policies/terms-of-use",
+    "declared": "Account, prompts/content you submit, device/usage",
+    "notes": "Anything typed into an AI app leaves the machine \u2014 that is the declared function, review data entered."
+  },
+  {
+    "name": "Anthropic",
+    "owner": "Anthropic",
+    "category": "AI Service",
+    "domains": [
+      "anthropic.com",
+      "claude.ai",
+      "claudeusercontent.com"
+    ],
+    "privacy_url": "https://www.anthropic.com/legal/privacy",
+    "terms_url": "https://www.anthropic.com/legal/terms",
+    "declared": "Account, prompts/content you submit, device/usage",
+    "notes": "Same caution as other AI services."
+  },
+  {
+    "name": "Discord",
+    "owner": "Discord Inc.",
+    "category": "Messaging / Voice",
+    "domains": [
+      "discord.com",
+      "discordapp.net",
+      "discordcdn.com"
+    ],
+    "privacy_url": "https://discord.com/privacy",
+    "terms_url": "https://discord.com/terms",
+    "declared": "Account, messages, voice, device",
+    "notes": "Persistent QUIC/UDP voice ports are expected during calls."
+  },
+  {
+    "name": "Slack",
+    "owner": "Slack / Salesforce",
+    "category": "Messaging / Productivity",
+    "domains": [
+      "slack.com",
+      "slack-edge.com",
+      "slack-msgs.com"
+    ],
+    "privacy_url": "https://slack.com/privacy",
+    "terms_url": "https://slack.com/terms-of-service",
+    "declared": "Account, workspace content, device/usage",
+    "notes": ""
+  },
+  {
+    "name": "Zoom",
+    "owner": "Zoom Video Communications",
+    "category": "Video Conferencing",
+    "domains": [
+      "zoom.us",
+      "zoom.com",
+      "zoomgov.com"
+    ],
+    "privacy_url": "https://zoom.us/privacy",
+    "terms_url": "https://zoom.us/terms",
+    "declared": "Account, meetings, device/network",
+    "notes": ""
+  },
+  {
+    "name": "Adobe",
+    "owner": "Adobe Inc.",
+    "category": "Productivity / Cloud",
+    "domains": [
+      "adobe.com",
+      "adobedc.net",
+      "adobe.io"
+    ],
+    "privacy_url": "https://www.adobe.com/privacy/policy.html",
+    "terms_url": "https://www.adobe.com/legal/terms.html",
+    "declared": "Account, documents, device/telemetry",
+    "notes": "Adobe apps commonly phone home for licensing/telemetry \u2014 documented behaviour."
+  },
+  {
+    "name": "Docker / Kubernetes endpoints",
+    "owner": "Docker Inc. / CNCF",
+    "category": "Developer Infrastructure",
+    "domains": [
+      "docker.com",
+      "docker.io",
+      "registry.docker.io",
+      "k8s.io",
+      "kubernetes.io"
+    ],
+    "privacy_url": "https://www.docker.com/legal/privacy-policy",
+    "terms_url": "https://www.docker.com/legal/terms",
+    "declared": "Account, image/plugin metadata",
+    "notes": "Localhost listeners for Docker Desktop are normal; LAN-exposed ones are not."
+  },
+  {
+    "name": "Ubuntu / Canonical",
+    "owner": "Canonical Ltd.",
+    "category": "OS Update",
+    "domains": [
+      "ubuntu.com",
+      "canonical.com",
+      "archive.ubuntu.com",
+      "ports.ubuntu.com"
+    ],
+    "privacy_url": "https://ubuntu.com/legal/data-privacy",
+    "terms_url": "https://ubuntu.com/legal/terms-and-policies",
+    "declared": "Update/telemetry (configurable)",
+    "notes": ""
+  },
+  {
+    "name": "Known AdTech / Trackers (catch-all)",
+    "owner": "Various",
+    "category": "Advertising / Tracking",
+    "domains": [
+      "doubleclick.net",
+      "googlesyndication.com",
+      "taboola.com",
+      "outbrain.com",
+      "criteo.com",
+      "scorecardresearch.com",
+      "quantserve.com",
+      "amazon-adsystem.com",
+      "adsrvr.org",
+      "pubmatic.com",
+      "rubiconproject.com",
+      "sharethrough.com",
+      "moatads.com",
+      "adsafeprotected.com"
+    ],
+    "privacy_url": "",
+    "terms_url": "",
+    "declared": "Cross-site browsing / device identifiers for ad targeting",
+    "notes": "Presence inside a non-browser, non-ad-supported app = flag for review. No single ToS \u2014 depends on publisher."
+  }
+]
